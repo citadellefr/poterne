@@ -1,0 +1,3 @@
+{
+  "tenant1": "hex-sha256-of-the-ed25519-public-key-of-its-client-certificate"
+}

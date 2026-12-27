@@ -1,0 +1,23 @@
+# Binary
+/Citadelle_gateway
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+/tenants.json
+*.key
+*.pem
+
+# Written by the release process
+/VERSION
+
+# Editors, OS, logs
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.swo
+*.log
+*.tmp
+*.bak
